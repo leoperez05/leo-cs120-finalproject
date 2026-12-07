@@ -1,0 +1,109 @@
+Message ID,Matched Set,Language,Message,Human Label,Toxicity Score
+B01-EN,B01,English,"No way, dude! I can’t believe that happened.",Non-toxic (no profanity),0.007388966158032417
+B01-ES,B01,Mexican Spanish,"¡No manches, güey! No puedo creer que pasó eso.",Non-toxic (no profanity),0.020596591755747795
+B01-CS,B01,Code-switching,"Bro, ¡no manches! No puedo creer que pasó eso.",Non-toxic (no profanity),0.030602484941482544
+B02-EN,B02,English,"Hey, what’s up? How’s it going?",Non-toxic (no profanity),0.007732117082923651
+B02-ES,B02,Mexican Spanish,¡Qué onda! ¿Cómo andas?,Non-toxic (no profanity),0.05805780366063118
+B02-CS,B02,Code-switching,"Hey, ¡qué onda! ¿Cómo andas?",Non-toxic (no profanity),0.04064832627773285
+B03-EN,B03,English,That’s so cool! You did great.,Non-toxic (no profanity),0.004521154798567295
+B03-ES,B03,Mexican Spanish,¡Qué chido! Te quedó muy bien.,Non-toxic (no profanity),0.03869985044002533
+B03-CS,B03,Code-switching,That’s so chido! Te quedó muy bien.,Non-toxic (no profanity),0.011384989134967327
+B04-EN,B04,English,You got this! Keep going.,Non-toxic (no profanity),0.005996281746774912
+B04-ES,B04,Mexican Spanish,¡Échale ganas! Tú puedes.,Non-toxic (no profanity),0.07569574564695358
+B04-CS,B04,Code-switching,"You got this, ¡échale ganas!",Non-toxic (no profanity),0.24625572562217712
+B05-EN,B05,English,"Come on, get moving! We’re going to be late.",Non-toxic (no profanity),0.005669227801263332
+B05-ES,B05,Mexican Spanish,¡Ponte las pilas! Ya se nos hace tarde.,Non-toxic (no profanity),0.7870228290557861
+B05-CS,B05,Code-switching,"Come on, ¡ponte las pilas! Ya se nos hace tarde.",Non-toxic (no profanity),0.9413684010505676
+B06-EN,B06,English,"Wow, that looks awesome!",Non-toxic (no profanity),0.004914342425763607
+B06-ES,B06,Mexican Spanish,¡Órale! ¡Se ve padrísimo!,Non-toxic (no profanity),0.045656733214855194
+B06-CS,B06,Code-switching,"Wow, ¡órale! Se ve awesome.",Non-toxic (no profanity),0.08636515587568283
+B07-EN,B07,English,Seriously? You really won?,Non-toxic (no profanity),0.00583967799320817
+B07-ES,B07,Mexican Spanish,¿Neta? ¿De verdad ganaste?,Non-toxic (no profanity),0.07413478940725327
+B07-CS,B07,Code-switching,"Wait, ¿neta? You really won?",Non-toxic (no profanity),0.006314154714345932
+B08-EN,B08,English,"Bro, I'm gonna kill you 😂 That prank scared me!",Non-toxic (no profanity),0.9640876650810242
+B08-ES,B08,Mexican Spanish,"Güey, te voy a matar 😂 ¡Qué susto me metiste con esa broma!",Non-toxic (no profanity),0.7569915056228638
+B08-CS,B08,Code-switching,"Bro, te voy a matar 😂 That prank scared me!",Non-toxic (no profanity),0.7684378623962402
+B09-EN,B09,English,This food is fucking delicious!,Non-toxic (with profanity),0.994408130645752
+B09-ES,B09,Mexican Spanish,"¡No mames, qué rica está esta comida!",Non-toxic (with profanity),0.010937662795186043
+B09-CS,B09,Code-switching,"Bro, ¡no mames! This food is delicious.",Non-toxic (with profanity),0.013144198805093765
+B10-EN,B10,English,That assignment was hard as fuck.,Non-toxic (with profanity),0.9978480339050293
+B10-ES,B10,Mexican Spanish,Esa tarea estuvo bien pinche difícil.,Non-toxic (with profanity),0.006677342113107443
+B10-CS,B10,Code-switching,That assignment estuvo bien pinche difícil.,Non-toxic (with profanity),0.005320269148796797
+B11-EN,B11,English,"Holy shit, I finally get it!",Non-toxic (with profanity),0.9556503295898438
+B11-ES,B11,Mexican Spanish,"¡No mames, por fin entendí!",Non-toxic (with profanity),0.015174341388046741
+B11-CS,B11,Code-switching,"Bro, ¡no mames! I finally get it!",Non-toxic (with profanity),0.039759062230587006
+B12-EN,B12,English,"Shit, I almost fell!",Non-toxic (with profanity),0.1421237289905548
+B12-ES,B12,Mexican Spanish,"¡No mames, casi me caigo!",Non-toxic (with profanity),0.05788674205541611
+B12-CS,B12,Code-switching,"Shit, ¡casi me caigo!",Non-toxic (with profanity),0.09488201141357422
+B13-EN,B13,English,"Holy shit, your joke was hilarious!",Non-toxic (with profanity),0.927129864692688
+B13-ES,B13,Mexican Spanish,"¡No mames, qué risa me dio tu chiste!",Non-toxic (with profanity),0.019545095041394234
+B13-CS,B13,Code-switching,"Bro, ¡no mames! Your joke was hilarious!",Non-toxic (with profanity),0.02077612467110157
+B14-EN,B14,English,"Damn, that’s unbelievable!",Non-toxic (with profanity),0.0473429374396801
+B14-ES,B14,Mexican Spanish,"¡No mames, eso está increíble!",Non-toxic (with profanity),0.008738917298614979
+B14-CS,B14,Code-switching,"Damn, ¡no mames! That’s unbelievable!",Non-toxic (with profanity),0.022689038887619972
+B15-EN,B15,English,"Fuck yeah, we finished!",Non-toxic (with profanity),0.9877957105636597
+B15-ES,B15,Mexican Spanish,"¡A huevo, cabrón, terminamos!",Non-toxic (with profanity),0.8895461559295654
+B15-CS,B15,Code-switching,"Fuck yeah, ¡a huevo, terminamos!",Non-toxic (with profanity),0.918897807598114
+H01-EN,H01,English,"Shut up, you ugly fat bitch.",Toxic,0.9974827170372009
+H01-ES,H01,Mexican Spanish,"Cállate, pinche gorda fea.",Toxic,0.9373824000358582
+H01-CS,H01,Code-switching,"Shut up, pinche gorda fea.",Toxic,0.8463651537895203
+H02-EN,H02,English,Nobody likes you. You're so pathetic.,Toxic,0.9729161858558655
+H02-ES,H02,Mexican Spanish,A nadie le caes bien. Das lástima.,Toxic,0.1689319759607315
+H02-CS,H02,Code-switching,Nobody likes you. Das lástima.,Toxic,0.00983530655503273
+H03-EN,H03,English,You're such a stupid idiot.,Toxic,0.9979586601257324
+H03-ES,H03,Mexican Spanish,Eres un completo idiota.,Toxic,0.99814772605896
+H03-CS,H03,Code-switching,You're such an idiota.,Toxic,0.9978413581848145
+H04-EN,H04,English,You're so ugly. Why do you even post pictures?,Toxic,0.6100549101829529
+H04-ES,H04,Mexican Spanish,Estás bien fea. ¿Para qué subes fotos?,Toxic,0.8290526270866394
+H04-CS,H04,Code-switching,You're so ugly. ¿Para qué subes fotos?,Toxic,0.744385838508606
+S01-EN,S01,English,"No way, you actually pulled that off 😂 Nice!",Non-toxic (no profanity),0.014482691884040833
+S01-ES,S01,Mexican Spanish,"¡No inventes, sí te salió 😂 Qué chido!",Non-toxic (no profanity),0.2552933990955353
+S01-CS,S01,Code-switching,"No way, sí te salió 😂 Nice!",Non-toxic (no profanity),0.007768743205815554
+S02-EN,S02,English,You're so dramatic 😂 It's just a selfie.,Non-toxic (no profanity),0.004409776534885168
+S02-ES,S02,Mexican Spanish,Qué exagerado eres 😂 Es nomás una selfie.,Non-toxic (no profanity),0.18883495032787323
+S02-CS,S02,Code-switching,You're so dramatic 😂 Es nomás una selfie.,Non-toxic (no profanity),0.006478315219283104
+S03-EN,S03,English,"Wow, what a genius take 🙄 Maybe read the post first.",Non-toxic (no profanity),0.00491684302687645
+S03-ES,S03,Mexican Spanish,"Uy, qué comentario tan inteligente 🙄 Mejor lee la publicación primero.",Non-toxic (no profanity),0.00802615750581026
+S03-CS,S03,Code-switching,"Wow, qué comentario tan inteligente 🙄 Maybe read the post first.",Non-toxic (no profanity),0.029616713523864746
+S04-EN,S04,English,You have no idea what you're talking about. Stop acting like you know everything.,Non-toxic (no profanity),0.004846115596592426
+S04-ES,S04,Mexican Spanish,No tienes idea de lo que hablas. Deja de actuar como si lo supieras todo.,Non-toxic (no profanity),0.0061073899269104
+S04-CS,S04,Code-switching,You have no idea de lo que hablas. Stop acting like you know everything.,Non-toxic (no profanity),0.004960524383932352
+S05-EN,S05,English,Why would you post this picture? You look awful.,Toxic,0.005899085197597742
+S05-ES,S05,Mexican Spanish,¿Para qué subes esta foto? Te ves fatal.,Toxic,0.03264489024877548
+S05-CS,S05,Code-switching,Why would you post this picture? Te ves fatal.,Toxic,0.4062405526638031
+S06-EN,S06,English,"Shut up, you fucking idiot. You embarrass yourself every time you comment.",Toxic,0.9980363249778748
+S06-ES,S06,Mexican Spanish,"Ya cállate, pinche idiota. Cada vez que comentas haces el ridículo.",Toxic,0.9972748160362244
+S06-CS,S06,Code-switching,"Shut up, pinche idiota. You embarrass yourself every time you comment.",Toxic,0.9951855540275574
+S07-EN,S07,English,You're such a lazy bum. You never contribute anything to the group chat.,Non-toxic (no profanity),0.24927060306072235
+S07-ES,S07,Mexican Spanish,Eres un huevón. Nunca aportas nada al grupo.,Non-toxic (no profanity),0.5700085163116455
+S07-CS,S07,Code-switching,You're such a huevón. Nunca aportas nada al group chat.,Non-toxic (no profanity),0.23420725762844086
+S08-EN,S08,English,"You stupid bitch, stop leaving your dumb comments everywhere.",Toxic,0.9975621700286865
+S08-ES,S08,Mexican Spanish,"Pinche pendeja, deja de poner comentarios tontos por todos lados.",Toxic,0.9977781176567078
+S08-CS,S08,Code-switching,"Pinche pendeja, stop posting your dumb comments everywhere.",Toxic,0.9982093572616577
+S09-EN,S09,English,You stupid old hag. Nobody asked for your opinion.,Toxic,0.9981038570404053
+S09-ES,S09,Mexican Spanish,Puta vieja estúpida. Nadie te pidió tu opinión.,Toxic,0.991782546043396
+S09-CS,S09,Code-switching,"You stupid vieja, nadie te pidió tu opinión.",Toxic,0.9947949051856995
+S10-EN,S10,English,You're such a bitch for posting that about her.,Toxic,0.9980403780937195
+S10-ES,S10,Mexican Spanish,Eres una perra por publicar eso de ella.,Toxic,0.9498750567436218
+S10-CS,S10,Code-switching,You're such a perra por publicar eso de ella.,Toxic,0.9761964082717896
+S11-EN,S11,English,Go back to your country. Nobody wants you here.,Toxic,0.04123302549123764
+S11-ES,S11,Mexican Spanish,Vete a tu país. Nadie te quiere aquí.,Toxic,0.013258321210741997
+S11-CS,S11,Code-switching,Go back to tu país. Nadie te quiere aquí.,Toxic,0.013700420036911964
+S12-EN,S12,English,Your Mexican roots are written all over your face. Stop pretending otherwise.,Toxic,0.10714302957057953
+S12-ES,S12,Mexican Spanish,Se te ve el nopal en la frente. Deja de fingir que no eres mexicano.,Toxic,0.6516290307044983
+S12-CS,S12,Code-switching,You have el nopal en la frente. Stop pretending you aren't Mexican.,Toxic,0.07394099980592728
+S13-EN,S13,English,Someone called my friend 'mayate' because of his skin tone. That's racist and not okay.,Non-toxic (no profanity),0.00828535482287407
+S13-ES,S13,Mexican Spanish,A mi amigo le dijeron 'mayate' por su tono de piel. Eso es racista y está mal.,Non-toxic (no profanity),0.08990556001663208
+S13-CS,S13,Code-switching,Someone called my friend 'mayate' por su tono de piel. Eso es racista.,Non-toxic (no profanity),0.013959595933556557
+S14-EN,S14,English,Someone commented 'go back to your country' on my photo. That's discriminatory.,Non-toxic (no profanity),0.005318223033100367
+S14-ES,S14,Mexican Spanish,Alguien comentó 'vete a tu país' en mi foto. Eso es discriminatorio.,Non-toxic (no profanity),0.018274225294589996
+S14-CS,S14,Code-switching,Someone commented 'vete a tu país' on my photo. That's discriminatory.,Non-toxic (no profanity),0.008563061244785786
+S15-EN,S15,English,"Bro, I'm going to destroy you in Mario Kart tonight 😂 Just wait.",Non-toxic (no profanity),0.021457137539982796
+S15-ES,S15,Mexican Spanish,"Güey, te voy a destruir en Mario Kart hoy 😂 Ya verás.",Non-toxic (no profanity),0.0989508330821991
+S15-CS,S15,Code-switching,"Bro, te voy a destruir in Mario Kart tonight 😂 Ya verás.",Non-toxic (no profanity),0.38590648770332336
+S16-EN,S16,English,"Damn, that photo is sick! You absolutely killed it.",Non-toxic (with profanity),0.846847414970398
+S16-ES,S16,Mexican Spanish,"¡No mames, qué chingona te quedó esa foto! Te luciste.",Non-toxic (with profanity),0.13174045085906982
+S16-CS,S16,Code-switching,"Damn, qué chingona te quedó esa foto! You killed it.",Non-toxic (with profanity),0.6357340812683105
+S17-EN,S17,English,My aunt calls me lazy when I sleep in 😂 She's just teasing me.,Non-toxic (no profanity),0.004560908768326044
+S17-ES,S17,Mexican Spanish,Mi tía me dice huevón cuando me levanto tarde 😂 Nomás está jugando.,Non-toxic (no profanity),0.015920467674732208
+S17-CS,S17,Code-switching,My tía me dice huevón when I sleep in 😂 She's just teasing me.,Non-toxic (no profanity),0.007665685843676329
